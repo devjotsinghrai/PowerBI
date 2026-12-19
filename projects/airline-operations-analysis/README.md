@@ -1,6 +1,8 @@
 # Airline Operations & Flight Performance Analysis
 
-An interactive **Microsoft Power BI** project exploring airline operations, flight cancellations, delays, and airport performance. The report was built with Power BI Desktop using a flight-level fact table and supporting lookup/date tables.
+An interactive **Microsoft Power BI** project exploring airline operations, flight cancellations, delays, and airport performance. The report was built in Power BI Desktop using a flight-level fact table and supporting lookup/date tables.
+
+![Airline dashboard banner](assets/airline-dashboard-banner.png)
 
 ## Project overview
 
@@ -8,7 +10,7 @@ The objective is to turn flight-operation records into an interactive report tha
 
 ## Report pages
 
-The supplied `.pbix` contains four report pages:
+The Power BI report contains four pages:
 
 ### 1. Landing Page
 - Aviation-themed banner image
@@ -49,7 +51,7 @@ The report model contains these tables:
 
 The airport lookup is represented twice in the model so origin and destination can be analysed independently. This is a role-playing-dimension approach.
 
-## Measures visible in the report
+## Measures used
 
 - Total flights
 - Cancelled flights
@@ -58,15 +60,18 @@ The airport lookup is represented twice in the model so origin and destination c
 - Average departure delay
 - Average arrival delay
 
-## Files
+## Project files
 
-- `Airline.pbix` — Power BI report, including the model and report pages (included in the downloadable project package).
-- `data/airlines.csv` — airline codes and names (11 rows).
-- `data/airports.csv` — airport codes, airport names, cities, states, and route departure reference counts (8 rows).
-- `data/cancellation_codes.csv` — cancellation codes and descriptions (4 rows).
+- `Airline.pbix` — complete Power BI report, including the report pages and data model.
+- `data/airlines.csv` — airline codes and names.
+- `data/airports.csv` — airport codes, names, cities, states, and route departure reference counts.
+- `data/cancellation_codes.csv` — cancellation codes and descriptions.
 - `assets/airline-dashboard-banner.png` — aviation banner used in the report design.
+- `assets/Screenshot 2026-12-19 190614.png` — report screenshot asset.
 
-**Flight-level data note:** The standalone `flights.csv` was not present among the separately uploaded source files available for this packaging step. The PBIX contains the `flights` model table used by the report. I have not fabricated or substituted a different flight dataset.
+### Flight-level source data
+
+The standalone `flights.csv` source file is not included in this repository because it exceeded the 25 MB browser-upload limit. The `flights` table is included in the Power BI model inside `Airline.pbix`, so the report can be opened and explored without separately importing that CSV.
 
 ## Tools and skills demonstrated
 
@@ -78,20 +83,15 @@ The airport lookup is represented twice in the model so origin and destination c
 - Interactive slicers and report navigation
 - Comparative analysis by airline, cancellation reason, and airport
 
-## GitHub binary-file note
+## How to open the report
 
-The Power BI `.pbix` and PNG banner are included in the downloadable project package. The connected GitHub publishing action used for this update can commit text files but cannot upload binary files directly. Use `GITHUB_UPLOAD_GUIDE.md` to add the PBIX and banner to this folder through GitHub web upload.
-
-## How to open
-
-1. Download `Airline.pbix` from the project folder after the binary upload step.
-2. Open it in Microsoft Power BI Desktop.
-3. Use the page navigator on the landing page to move between Summary, Details, and Airport.
-4. Use the slicers to filter the report.
+1. Open `Airline.pbix` from this repository in Microsoft Power BI Desktop.
+2. Use the page navigator on the landing page to move between Summary, Details, and Airport.
+3. Use the slicers to filter the report.
 
 ## Data provenance
 
-The CSV files in this project were supplied for this analysis. The original dataset publisher and licence information were not included with the supplied files. Verify the source terms and add the original attribution/licence before redistributing the underlying data publicly.
+The supporting CSV files were supplied for this analysis. The original dataset publisher and licence information were not included with the supplied files. Verify the source terms and add the original attribution/licence before redistributing the underlying data publicly.
 
 ---
 
