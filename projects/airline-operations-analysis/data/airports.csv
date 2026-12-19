@@ -2,7 +2,7 @@ airport_code,airport_name,city_name,state_code,state_name,departures_all_routes
 ATL,Hartsfield-Jackson Atlanta International Airport,Atlanta,GA,Georgia,314433
 CLT,Charlotte Douglas International Airport,Charlotte,NC,North Carolina,195425
 DEN,Denver International Airport,Denver,CO,Colorado,317686
-DFW,Dallas/Fort Worth International Airport,Dallas,TX,Texas,315854
+DFW,Dallas/Fort Worth International Airport,Dallas/Fort Worth,TX,Texas,315854
 LAS,Harry Reid International Airport,Las Vegas,NV,Nevada,183803
 LAX,Los Angeles International Airport,Los Angeles,CA,California,190472
 ORD,Chicago O'Hare International Airport,Chicago,IL,Illinois,327028
