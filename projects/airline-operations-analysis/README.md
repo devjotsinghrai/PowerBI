@@ -62,16 +62,13 @@ The airport lookup is represented twice in the model so origin and destination c
 
 ## Project files
 
-- `Airline.pbix` — complete Power BI report, including the report pages and data model.
-- `data/airlines.csv` — airline codes and names.
-- `data/airports.csv` — airport codes, names, cities, states, and route departure reference counts.
-- `data/cancellation_codes.csv` — cancellation codes and descriptions.
-- `assets/airline-dashboard-banner.png` — aviation banner used in the report design.
-- `assets/Screenshot 2026-12-19 190614.png` — report screenshot asset.
-
-### Flight-level source data
-
-The standalone `flights.csv` source file is not included in this repository because it exceeded the 25 MB browser-upload limit. The `flights` table is included in the Power BI model inside `Airline.pbix`, so the report can be opened and explored without separately importing that CSV.
+- [`Airline.pbix`](Airline.pbix) — complete Power BI report, including its report pages and data model.
+- [`data/flights.csv.zip`](data/flights.csv.zip) — compressed flight-level source dataset (approximately 10.6 MB).
+- [`data/airlines.csv`](data/airlines.csv) — airline codes and names.
+- [`data/airports.csv`](data/airports.csv) — airport codes, names, cities, states, and route departure reference counts.
+- [`data/cancellation_codes.csv`](data/cancellation_codes.csv) — cancellation codes and descriptions.
+- [`assets/airline-dashboard-banner.png`](assets/airline-dashboard-banner.png) — aviation banner used in the report design.
+- [`assets/Screenshot 2026-12-19 190614.png`](assets/Screenshot%202026-12-19%20190614.png) — report screenshot asset.
 
 ## Tools and skills demonstrated
 
@@ -85,13 +82,14 @@ The standalone `flights.csv` source file is not included in this repository beca
 
 ## How to open the report
 
-1. Open `Airline.pbix` from this repository in Microsoft Power BI Desktop.
-2. Use the page navigator on the landing page to move between Summary, Details, and Airport.
-3. Use the slicers to filter the report.
+1. Download `Airline.pbix` from this repository.
+2. Open it in Microsoft Power BI Desktop.
+3. Use the page navigator on the landing page to move between Summary, Details, and Airport.
+4. Use the slicers to filter the report.
 
 ## Data provenance
 
-The supporting CSV files were supplied for this analysis. The original dataset publisher and licence information were not included with the supplied files. Verify the source terms and add the original attribution/licence before redistributing the underlying data publicly.
+The supplied CSV files were used for this analysis. The original dataset publisher and licence information were not included with the supplied files. Verify the source terms and add the original attribution/licence before redistributing the underlying data publicly.
 
 ---
 
